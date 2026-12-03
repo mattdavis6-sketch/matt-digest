@@ -350,5 +350,15 @@
       <itunes:duration>00:15:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Digest - Thu Dec 3 - Memory, creatine and Vance's campaign</title>
+      <description>Huberman Lab with Larry Cahill on sex differences in memory, Mel Robbins with Rhonda Patrick on five core supplements, Arthur Brooks with Tony Robbins and Dean Graziosi, two Ben Shapiro episodes (the shrinking US population, J.D. Vance's 2028 speech), and two Glenn Beck Best of the Program recaps (Jeffrey Ladish, Mike Lee). 487 minutes of source audio.</description>
+      <itunes:summary>Huberman Lab with Larry Cahill on sex differences in memory, Mel Robbins with Rhonda Patrick on five core supplements, Arthur Brooks with Tony Robbins and Dean Graziosi, two Ben Shapiro episodes (the shrinking US population, J.D. Vance's 2028 speech), and two Glenn Beck Best of the Program recaps (Jeffrey Ladish, Mike Lee). 487 minutes of source audio.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 03:35:57 -0500</pubDate>
+      <guid isPermaLink="false">tcbc-digest-202612030335-3e783f44</guid>
+      <enclosure url="https://github.com/mattdavis6-sketch/matt-digest/releases/download/audio/digest-2026-12-03-0335.mp3" length="5689008" type="audio/mpeg"/>
+      <itunes:duration>00:15:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
